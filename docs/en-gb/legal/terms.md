@@ -5,10 +5,6 @@ sidebar: false
 outline: false
 ---
 
-<!-- TODO(legal): written to describe how the site and tools actually behave,
-but it has not been reviewed by a lawyer. Have it checked before relying on it —
-particularly the liability section. -->
-
 **Last updated: 25 September 2026.**
 
 These terms govern your use of this website and of the free tools we publish.

@@ -17,7 +17,7 @@ sections:
   - type: cta
     id: contact
     title: Let's Discuss Your Next Initiative
-    subtitle: >- 
+    subtitle: >-
       Whether scoping a specific system requirement or exploring technical feasibility, we are
       always ready to collaborate.
     actions:
@@ -36,12 +36,12 @@ partnerships rather than transactional, one-off deliveries.
 
 ## Who We Are Best Suited For
 
-- **Complex business logic is the primary challenge**: You require a dedicated system tailored 
+- **Complex business logic is the primary challenge**: You require a dedicated system tailored
   around distinct, non-standard workflows, rather than generic templates that force your
   organisation to compromise.
 - **Requiring dependable full-stack technical capacity**: You have not yet established an in-house
   engineering team, or existing technical resources are fully committed and require autonomous,
   end-to-end delivery.
 - **Valuing long-term stability and continuous evolution**: Deployment is merely day one. You prefer
-  an experienced technical team that understands your systems deeply and remains available for 
+  an experienced technical team that understands your systems deeply and remains available for
   sustained maintenance and agile iterations.

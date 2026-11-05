@@ -5,10 +5,6 @@ sidebar: false
 outline: false
 ---
 
-<!-- TODO(legal): reviewed for factual accuracy against the actual build (no
-cookies, no analytics, two localStorage keys), but it has not been reviewed by
-a lawyer. Have it checked before relying on it. -->
-
 **Last updated: 25 September 2026.**
 
 This policy covers this website and the tools we publish under it. It is issued

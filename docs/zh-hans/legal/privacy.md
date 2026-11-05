@@ -5,9 +5,6 @@ sidebar: false
 outline: false
 ---
 
-<!-- TODO(legal): 已对照实际构建核实过事实（不使用 cookie、无统计脚本、仅两个
-localStorage 键），但未经律师审阅。正式依赖前请交由法务检查。 -->
-
 **最后更新：2026 年 9 月 25 日。**
 
 本政策适用于本网站及我们在其下发布的工具。发布方为长沙曜珀科技有限公司（下称"我们"），即 onixbyte.com 与 onixbyte.cn 的运营方。
