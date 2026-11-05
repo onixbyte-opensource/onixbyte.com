@@ -51,16 +51,17 @@ rspress.cn.config.ts`, which differs from the default in four ways:
 | Canonical, `hreflang`, `og:url` | `onixbyte.com`    | `onixbyte.cn`  |
 | `sitemap.xml`, `robots.txt`     | `onixbyte.com`    | `onixbyte.cn`  |
 | Social links                    | GitHub, Douyin, X | GitHub, Douyin |
+| Filing numbers (ICP + MPS)      | none              | ICP + MPS      |
 
 **The default language differs per target**, so the routes do too. Rspress
 serves the default locale without a prefix:
 
-|                 | `.com`                   | `.cn`                         |
-| --------------- | ------------------------ | ----------------------------- |
-| English home    | `/`                      | `/en-gb/`                     |
-| Chinese home    | `/zh-hans/`              | `/`                           |
-| English privacy | `/legal/privacy`         | `/en-gb/legal/privacy`        |
-| Chinese privacy | `/zh-hans/legal/privacy` | `/legal/privacy`              |
+|                 | `.com`                   | `.cn`                  |
+| --------------- | ------------------------ | ---------------------- |
+| English home    | `/`                      | `/en-gb/`              |
+| Chinese home    | `/zh-hans/`              | `/`                    |
+| English privacy | `/legal/privacy`         | `/en-gb/legal/privacy` |
+| Chinese privacy | `/zh-hans/legal/privacy` | `/legal/privacy`       |
 
 Content paths under `docs/` are unaffected — only the prefixes change, and
 Rspress rewrites internal links per locale automatically.
@@ -68,6 +69,12 @@ Rspress rewrites internal links per locale automatically.
 X is omitted from the `.cn` build because it is not reachable from mainland
 China. Which links count as domestic is a single list in `rspress.config.ts`
 (`SOCIAL_LINKS`) — move an entry between the two arrays to change a build.
+
+The `.cn` build also carries the ICP and Public Security filing numbers in the
+site footer. Both strings and the Public Security emblem (`docs/public/mps-badge.png`)
+live in `theme/lib/site.ts`; the target is injected into client code via
+Rsbuild's `source.define` so the unused target's markup drops out of the
+bundle. The `.com` build renders neither filing number.
 
 Rspress ships preset icons for Weibo, Bilibili, Zhihu, Juejin, QQ and WeChat,
 but not for Douyin, and its preset registry cannot be extended from userland.
