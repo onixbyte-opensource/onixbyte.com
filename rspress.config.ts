@@ -4,18 +4,20 @@ import { defineConfig } from "@rspress/core"
 import type { RspressPlugin, SocialLink, UserConfig } from "@rspress/core"
 import { pluginSitemap } from "@rspress/plugin-sitemap"
 import { DOUYIN_ICON } from "./theme/lib/social-icons"
+import type { SiteTarget } from "./theme/lib/site"
 
 /**
  * Which deployment this build targets.
  *
  * The two builds differ in more than colour: `onixbyte.cn` is hosted in
- * mainland China, so its build points every absolute URL at the `.cn` origin
- * and omits links to sites that are not reliably reachable from there.
+ * mainland China, so its build points every absolute URL at the `.cn` origin,
+ * omits links to sites that are not reliably reachable from there, and carries
+ * the filing numbers. The type lives in `theme/lib/site.ts`, which is where
+ * client code reads the value back.
  *
  * Build with `pnpm build:com` / `pnpm build:cn` — see `package.json`. Both
  * write to `doc_build`, so run and deploy them one at a time.
  */
-export type SiteTarget = "com" | "cn"
 
 const ORIGINS: Record<SiteTarget, string> = {
   com: "https://onixbyte.com",
@@ -230,6 +232,20 @@ export function createConfig(target: SiteTarget): UserConfig {
     search: {
       mode: "local",
       codeBlocks: true,
+    },
+    /**
+     * Hands the target to client code.
+     *
+     * `theme/lib/site.ts` reads it back as `SITE_TARGET` to decide which filing
+     * numbers to render. Rsbuild substitutes the value at build time, so the
+     * other target's markup never reaches the bundle.
+     */
+    builderConfig: {
+      source: {
+        define: {
+          "process.env.ONIXBYTE_TARGET": JSON.stringify(target),
+        },
+      },
     },
     plugins: [
       pluginSitemap({

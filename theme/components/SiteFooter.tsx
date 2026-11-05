@@ -1,7 +1,16 @@
 import { useFrontmatter, useI18n, useLang, useSite } from "@rspress/core/runtime"
 import { Link } from "@rspress/core/theme-original"
 import type { CustomI18n } from "../lib/i18n"
-import { ICP_NUMBER, MIIT_URL, PRIVACY_PATH, TERMS_PATH } from "../lib/site"
+import {
+  ICP_NUMBER,
+  MIIT_URL,
+  MPS_BADGE_SRC,
+  MPS_NUMBER,
+  MPS_URL,
+  PRIVACY_PATH,
+  SITE_TARGET,
+  TERMS_PATH,
+} from "../lib/site"
 
 /**
  * Site-wide footer, injected through the `Layout` bottom slot so it appears on
@@ -33,11 +42,25 @@ export function SiteFooter() {
           {/* `Link` already applies the `rp-link` class itself. */}
           <Link href={`${prefix}${PRIVACY_PATH}`}>{t("footer.privacy")}</Link>
           <Link href={`${prefix}${TERMS_PATH}`}>{t("footer.terms")}</Link>
-          {/* The filing number must stay visible text and link to the MIIT
-              portal, per Chinese ICP requirements. */}
-          <a className="rp-link" href={MIIT_URL} target="_blank" rel="noopener noreferrer">
-            {ICP_NUMBER}
-          </a>
+          {/* Both filing numbers belong to the mainland-hosted site. The ICP
+              number must stay visible text linking to the MIIT portal, per
+              Chinese ICP requirements; the Public Security link is the markup
+              issued with that filing, emblem first. */}
+          {SITE_TARGET === "cn" && (
+            <>
+              <a className="rp-link" href={MIIT_URL} target="_blank" rel="noopener noreferrer">
+                {ICP_NUMBER}
+              </a>
+              <a
+                className="rp-link inline-flex items-center gap-1.5"
+                href={MPS_URL}
+                target="_blank"
+                rel="noreferrer">
+                <img src={MPS_BADGE_SRC} alt="" className="h-4 w-auto" />
+                {MPS_NUMBER}
+              </a>
+            </>
+          )}
         </nav>
       </div>
     </footer>
