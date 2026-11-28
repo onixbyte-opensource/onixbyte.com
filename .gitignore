@@ -2,11 +2,18 @@
 .DS_Store
 *.local
 *.log*
+.env
+.env.*
+!.env.example
 
 # Dist
 node_modules
 dist/
-doc_build/
+.ssr/
+services/contact-notifier/bin/
+
+# Legacy Rspress files, kept locally for reference only
+legacy/
 
 # IDE
 .vscode/*

@@ -1,0 +1,25 @@
+# Add this service to your existing Directus Compose file.
+#
+# If the Compose file already defines the network used by Directus, keep the
+# service block and drop the `networks`/`networks:` sections at the bottom.
+# The network name below is the default Docker Compose project network; check
+# `docker network ls` and adjust it if your Directus project differs.
+
+services:
+  contact-notifier:
+    build: ./services/contact-notifier
+    restart: unless-stopped
+    env_file: ./services/contact-notifier/.env
+    environment:
+      # Directus is reached over the internal Compose network.
+      DIRECTUS_URL: http://directus:8055
+    ports:
+      # Keep the service private; terminate TLS in your reverse proxy.
+      - "127.0.0.1:8787:8787"
+    networks:
+      - directus
+
+networks:
+  directus:
+    external: true
+    name: directus_default

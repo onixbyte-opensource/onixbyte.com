@@ -1,4 +1,9 @@
-# Lock files
-package-lock.json
+node_modules
+dist
+.ssr
+.react-router
+legacy
 pnpm-lock.yaml
-yarn.lock
+src/content/snapshot.json
+src/themes/generated
+assets

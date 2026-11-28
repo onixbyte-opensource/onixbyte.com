@@ -1,5 +1,6 @@
 {
-  "outputDirectory": "doc_build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
   "redirects": [
     {
       "source": "/zh-hans/projects",

@@ -10,33 +10,42 @@
     "pnpm": ">=12"
   },
   "scripts": {
-    "build": "rspress build",
-    "build:com": "rspress build --config rspress.config.ts",
-    "build:cn": "rspress build --config rspress.cn.config.ts",
-    "dev": "rspress dev",
+    "dev": "vite",
+    "build": "tsc -b && node scripts/build.mjs com",
+    "build:com": "tsc -b && node scripts/build.mjs com",
+    "build:cn": "tsc -b && node scripts/build.mjs cn",
+    "content:pull": "node --env-file-if-exists=.env scripts/pull-content.mjs",
+    "directus:setup": "node --env-file-if-exists=.env scripts/setup-directus.mjs",
+    "theme:build": "pnpm exec astryx theme build src/themes/onixbyte.ts --out src/themes/generated/onixbyte.css",
     "format": "prettier --write .",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
-    "preview": "rspress preview"
+    "typecheck": "tsc -b",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@rspress/core": "^2.0.10"
+    "@astryxdesign/core": "0.7.17",
+    "@astryxdesign/theme-neutral": "0.7.17",
+    "@stylexjs/stylex": "0.19.2",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router": "7.18.7",
+    "react-router-dom": "7.18.7"
   },
   "devDependencies": {
+    "@astryxdesign/cli": "0.7.17",
     "@eslint/js": "^9.39.4",
-    "@mdx-js/react": "3.1.1",
-    "@rspress/plugin-sitemap": "2.0.11",
-    "@tailwindcss/postcss": "^4.3.0",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^22.8.1",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.2.0",
     "eslint": "^9.39.4",
     "globals": "^17.5.0",
+    "marked": "^16.4.2",
     "prettier": "^3.8.2",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6",
-    "tailwindcss": "^4.3.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.58.1"
+    "typescript-eslint": "^8.58.1",
+    "vite": "^7.3.8"
   }
 }
