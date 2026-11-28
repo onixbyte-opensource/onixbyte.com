@@ -3,7 +3,7 @@ import PageHeader from "@/components/page-header"
 import Prose from "@/components/prose"
 import Seo from "@/components/seo"
 import AdvantageGrid from "@/components/sections/advantage-grid"
-import CtaBand from "@/components/sections/cta-band"
+// import CtaBand from "@/components/sections/cta-band"
 import SectionBand from "@/components/sections/section-band"
 import { uiFor } from "@/lib/i18n"
 import { useLang } from "@/lib/use-lang"
@@ -35,7 +35,7 @@ export default function AboutPage() {
         <AdvantageGrid />
       </SectionBand>
 
-      <CtaBand />
+      {/*<CtaBand />*/}
     </>
   )
 }

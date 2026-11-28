@@ -80,6 +80,7 @@ pnpm build:cn         # .cn build (Chinese unprefixed, Chinese filings)
 pnpm preview          # serve the last build from dist/
 pnpm theme:build      # rebuild the Astryx theme CSS/JS
 pnpm content:pull     # refresh the content snapshot from Directus
+pnpm deploy:cn        # pull, build .cn, upload and atomically publish to onixbyte.cn
 pnpm directus:setup   # create/update collections, relations, permissions and seed
 pnpm lint             # ESLint
 pnpm typecheck        # tsc -b
@@ -279,7 +280,7 @@ rate-limited.
 /services             Services index
 /services/:slug       custom-software | web-miniprogram | dev-consulting
 /products             Products index
-/products/:slug       assara-guide | prototype-manager
+/products/:slug       dev-lab | dnsmasq-admin | ahsarah-guide | prototype-manager
 /work                 Case studies index
 /work/:slug           Case study detail
 /blog                 Blog / changelog index
@@ -310,6 +311,7 @@ src/
   themes/             Astryx theme source and generated artifacts
 scripts/
   build.mjs           Client build → SSR build → prerender → SEO
+  deploy-cn.mjs       Pull, build, upload and atomically publish the .cn site
   prerender.mjs       Static HTML writer
   pull-content.mjs    Snapshot generator
   setup-directus.mjs  Idempotent Directus bootstrap
@@ -323,8 +325,24 @@ legacy/               Old Rspress files, kept locally and git-ignored
 
 ## Deployment
 
-Vercel serves `dist` with `cleanUrls`; see `vercel.json`. Build one target at a
-time and publish it, since both write to `dist/`. Each build also writes
-`sitemap.xml`, `robots.txt` and `404.html`. The production build needs the
-committed snapshot or reachable Directus content, not a database connection at
-request time.
+`onixbyte.cn` is served by Caddy from `/var/httpd/onixbyte` on the
+`onixbyte.cn` host. After changing content in Directus, publish with:
+
+```bash
+pnpm deploy:cn
+```
+
+The script forces a live content pull, builds the `.cn` target with
+`VITE_CONTACT_ENDPOINT`, uploads an archive, and atomically swaps the site
+directory only after the archive has extracted successfully. It keeps the
+previous directory as `/var/httpd/onixbyte.bak-<timestamp>` and verifies the
+public homepage afterwards.
+
+Defaults: `root@onixbyte.cn`, `/var/httpd/onixbyte`,
+`~/.ssh/id_ed25519`, and `https://directus.onixbyte.cn/api/contact`. Override
+with `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_PATH`, `DEPLOY_KEY` or
+`VITE_CONTACT_ENDPOINT`.
+
+`.com` is not published by this script. `vercel.json` remains for a separate
+`.com` deployment, and both targets write to `dist/`, so build and publish one
+target at a time.

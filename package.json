@@ -15,6 +15,7 @@
     "build:com": "tsc -b && node scripts/build.mjs com",
     "build:cn": "tsc -b && node scripts/build.mjs cn",
     "content:pull": "node --env-file-if-exists=.env scripts/pull-content.mjs",
+    "deploy:cn": "node scripts/deploy-cn.mjs",
     "directus:setup": "node --env-file-if-exists=.env scripts/setup-directus.mjs",
     "theme:build": "pnpm exec astryx theme build src/themes/onixbyte.ts --out src/themes/generated/onixbyte.css",
     "format": "prettier --write .",

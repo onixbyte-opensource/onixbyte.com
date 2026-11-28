@@ -456,10 +456,80 @@ Typical scope includes:
 
 export const products = [
   {
-    slug: "assara-guide",
-    icon: "🧭",
+    slug: "dev-lab",
+    icon: "🧪",
     featured: true,
     order: 1,
+    url: "https://github.com/onixbyte-opensource/dev-lab",
+    translations: {
+      "en-gb": {
+        name: "Dev Lab",
+        tagline: "A browser-local toolbox for developers.",
+        summary:
+          "A focused set of developer utilities, led by a structured JSON viewer with deep JSONPath support. Everything runs locally in your browser, so sensitive data never leaves your machine.",
+        body: `## Developer utilities that stay on your machine
+
+Dev Lab is a small suite of tools for the data plumbing that shows up in every project: inspecting JSON, querying it with JSONPath, and checking values without sending them anywhere.
+
+Every calculation runs in the browser sandbox. There is no upload step and no server-side processing, so configuration files, API responses and credentials remain on your own machine.
+
+The source is available on GitHub. New utilities are added as they prove useful, with the same local-first constraint.`,
+        highlights: [
+          {
+            title: "Local by design",
+            description: "No uploads; data is processed entirely in the browser.",
+          },
+          {
+            title: "JSONPath-first",
+            description: "Query structured payloads without writing throwaway scripts.",
+          },
+          {
+            title: "Open source",
+            description: "The code is public on GitHub.",
+          },
+        ],
+        badge: null,
+        seoTitle: "Dev Lab — OnixByte",
+        seoDescription:
+          "A browser-local developer toolbox with a JSONPath-powered JSON viewer and no data uploads.",
+      },
+      "zh-hans": {
+        name: "Dev Lab",
+        tagline: "面向开发者的浏览器本地工具箱。",
+        summary:
+          "为开发者准备的实用工具集，核心是支持 JSONPath 查询的结构化数据查看器。所有计算都在浏览器本地完成，敏感数据不会离开你的机器。",
+        body: `## 在本地完成的开发工具
+
+Dev Lab 关注日常开发中反复出现的数据处理：查看 JSON、用 JSONPath 查询结构，以及在不把数据发往任何地方的前提下检查取值。
+
+所有计算都在浏览器沙箱内完成，没有上传步骤，也没有服务端处理；配置文件、接口返回与凭据始终留在你自己的机器上。
+
+源码托管在 GitHub。新的工具会在确认真实有用后加入，并继续遵守本地优先的约束。`,
+        highlights: [
+          {
+            title: "本地优先",
+            description: "无需上传，所有数据都在浏览器内处理。",
+          },
+          {
+            title: "JSONPath 查询",
+            description: "无需临时脚本即可查询结构化数据。",
+          },
+          {
+            title: "开源",
+            description: "代码公开在 GitHub 上。",
+          },
+        ],
+        badge: null,
+        seoTitle: "Dev Lab — 曜珀科技",
+        seoDescription: "支持 JSONPath 查询的浏览器本地开发者工具箱，数据无需上传。",
+      },
+    },
+  },
+  {
+    slug: "ahsarah-guide",
+    icon: "🧭",
+    featured: true,
+    order: 2,
     url: null,
     translations: {
       "en-gb": {
@@ -514,7 +584,7 @@ Ahsarah Guide brings dispatches, weapon and equipment data, and practical tactic
     slug: "prototype-manager",
     icon: "🧰",
     featured: true,
-    order: 2,
+    order: 3,
     url: null,
     translations: {
       "en-gb": {
@@ -565,6 +635,72 @@ Prototype Manager 通过局域网托管一个静态构建目录。指向目录�
         badge: null,
         seoTitle: "Prototype Manager — 曜珀科技",
         seoDescription: "零配置的局域网 HTML 原型与静态构建托管工具。",
+      },
+    },
+  },
+  {
+    slug: "dnsmasq-admin",
+    icon: "📡",
+    featured: true,
+    order: 4,
+    url: "https://github.com/onixbyte-opensource/dnsmasq-admin",
+    translations: {
+      "en-gb": {
+        name: "dnsmasq-admin",
+        tagline: "A web admin interface for dnsmasq.",
+        summary:
+          "A focused web interface for reviewing and updating dnsmasq DNS and DHCP settings, without hand-editing configuration files.",
+        body: `## dnsmasq configuration without the config file
+
+dnsmasq-admin wraps the DNS and DHCP settings teams touch most often in a small web interface. It is aimed at networks where dnsmasq is already the right tool, but hand-editing configuration files is still the default workflow.
+
+The project is open source and distributed through our GitHub organisation.`,
+        highlights: [
+          {
+            title: "One place for DNS and DHCP",
+            description: "Review the settings that change most often.",
+          },
+          {
+            title: "Fewer manual edits",
+            description: "Make routine changes through the UI instead of editing files.",
+          },
+          {
+            title: "Open source",
+            description: "Source and releases live in the GitHub organisation.",
+          },
+        ],
+        badge: null,
+        seoTitle: "dnsmasq-admin — OnixByte",
+        seoDescription:
+          "A web admin interface for reviewing and updating dnsmasq DNS and DHCP settings.",
+      },
+      "zh-hans": {
+        name: "dnsmasq-admin",
+        tagline: "dnsmasq 的 Web 管理界面。",
+        summary:
+          "用于查看和调整 dnsmasq DNS 与 DHCP 配置的轻量 Web 界面，减少直接编辑配置文件的需要。",
+        body: `## 不必直接修改配置文件的 dnsmasq 管理
+
+dnsmasq-admin 把日常最常调整的 DNS 与 DHCP 设置集中到一个轻量 Web 界面中，面向那些已经使用 dnsmasq、但仍在手工编辑配置文件的网络环境。
+
+项目已开源，源码与发布版本位于我们的 GitHub 组织。`,
+        highlights: [
+          {
+            title: "集中查看",
+            description: "常用的 DNS 与 DHCP 设置在一处管理。",
+          },
+          {
+            title: "减少手工编辑",
+            description: "日常调整通过界面完成，而不是直接改文件。",
+          },
+          {
+            title: "开源",
+            description: "源码与版本发布在 GitHub 组织下。",
+          },
+        ],
+        badge: null,
+        seoTitle: "dnsmasq-admin — 曜珀科技",
+        seoDescription: "用于查看和调整 dnsmasq DNS 与 DHCP 配置的轻量 Web 管理界面。",
       },
     },
   },
@@ -819,7 +955,7 @@ export const pages = [
         body: `Alongside bespoke client engineering, we continuously incubate proprietary products. Each one starts from a genuine need and benefits from sustained technical stewardship.`,
         seoTitle: "Products & Tools — OnixByte",
         seoDescription:
-          "Ahsarah Guide and Prototype Manager — products built and maintained by OnixByte.",
+          "Dev Lab, dnsmasq-admin, Ahsarah Guide and Prototype Manager — products built and maintained by OnixByte.",
       },
       "zh-hans": {
         title: "产品矩阵",
@@ -827,7 +963,8 @@ export const pages = [
           "探索曜珀科技（OnixByte）的自研产品与 SaaS 服务矩阵，以扎实工程提供高可用数字化服务。",
         body: `除了为客户提供定制研发，我们也持续孵化自研产品。每一款都始于真实刚需，并坚持长期的工程投入与精细打磨。`,
         seoTitle: "自研产品与工具 — 曜珀科技",
-        seoDescription: "阿萨拉向导与 Prototype Manager —— 曜珀科技自研并长期维护的产品。",
+        seoDescription:
+          "Dev Lab、dnsmasq-admin、阿萨拉向导与 Prototype Manager —— 曜珀科技自研并长期维护的产品。",
       },
     },
   },

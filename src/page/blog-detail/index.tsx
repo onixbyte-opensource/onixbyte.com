@@ -4,7 +4,7 @@ import { getPost, tr } from "@/content"
 import NotFoundContent from "@/components/not-found-content"
 import Prose from "@/components/prose"
 import Seo from "@/components/seo"
-import CtaBand from "@/components/sections/cta-band"
+// import CtaBand from "@/components/sections/cta-band"
 import { formatDate } from "@/lib/format"
 import { uiFor } from "@/lib/i18n"
 import { localePath } from "@/lib/site"
@@ -67,7 +67,7 @@ export default function BlogDetailPage() {
         ) : null}
       </article>
 
-      <CtaBand tinted />
+      {/*<CtaBand tinted />*/}
     </>
   )
 }

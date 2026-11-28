@@ -3,7 +3,7 @@ import PageHeader from "@/components/page-header"
 import PostCard from "@/components/post-card"
 import Prose from "@/components/prose"
 import Seo from "@/components/seo"
-import CtaBand from "@/components/sections/cta-band"
+// import CtaBand from "@/components/sections/cta-band"
 import { uiFor } from "@/lib/i18n"
 import { useLang } from "@/lib/use-lang"
 
@@ -41,7 +41,7 @@ export default function BlogPage() {
         ) : null}
       </section>
 
-      <CtaBand tinted />
+      {/*<CtaBand tinted />*/}
     </>
   )
 }

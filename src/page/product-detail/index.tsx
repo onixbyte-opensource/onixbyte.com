@@ -6,7 +6,7 @@ import { getProduct, tr } from "@/content"
 import NotFoundContent from "@/components/not-found-content"
 import Prose from "@/components/prose"
 import Seo from "@/components/seo"
-import CtaBand from "@/components/sections/cta-band"
+// import CtaBand from "@/components/sections/cta-band"
 import { uiFor } from "@/lib/i18n"
 import { localePath } from "@/lib/site"
 import { useLang } from "@/lib/use-lang"
@@ -91,7 +91,7 @@ export default function ProductDetailPage() {
         ) : null}
       </section>
 
-      <CtaBand tinted />
+      {/*<CtaBand tinted />*/}
     </>
   )
 }

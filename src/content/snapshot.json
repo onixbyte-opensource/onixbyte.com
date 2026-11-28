@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:23:14.222Z",
+  "generatedAt": "2026-11-28T08:11:58.397Z",
   "source": "live",
   "languages": [
     {
@@ -420,13 +420,70 @@
   ],
   "products": [
     {
-      "slug": "assara-guide",
+      "slug": "dev-lab",
+      "icon": "🧪",
+      "url": "https://github.com/onixbyte-opensource/dev-lab",
+      "logoImage": null,
+      "coverImage": null,
+      "featured": true,
+      "order": 1,
+      "translations": {
+        "en-gb": {
+          "name": "Dev Lab",
+          "tagline": "A browser-local toolbox for developers.",
+          "summary": "A focused set of developer utilities, led by a structured JSON viewer with deep JSONPath support. Everything runs locally in your browser, so sensitive data never leaves your machine.",
+          "bodyHtml": "<h2>Developer utilities that stay on your machine</h2>\n<p>Dev Lab is a small suite of tools for the data plumbing that shows up in every project: inspecting JSON, querying it with JSONPath, and checking values without sending them anywhere.</p>\n<p>Every calculation runs in the browser sandbox. There is no upload step and no server-side processing, so configuration files, API responses and credentials remain on your own machine.</p>\n<p>The source is available on GitHub. New utilities are added as they prove useful, with the same local-first constraint.</p>\n",
+          "highlights": [
+            {
+              "title": "Local by design",
+              "description": "No uploads; data is processed entirely in the browser."
+            },
+            {
+              "title": "JSONPath-first",
+              "description": "Query structured payloads without writing throwaway scripts."
+            },
+            {
+              "title": "Open source",
+              "description": "The code is public on GitHub."
+            }
+          ],
+          "badge": null,
+          "seoTitle": "Dev Lab — OnixByte",
+          "seoDescription": "A browser-local developer toolbox with a JSONPath-powered JSON viewer and no data uploads."
+        },
+        "zh-hans": {
+          "name": "Dev Lab",
+          "tagline": "面向开发者的浏览器本地工具箱。",
+          "summary": "为开发者准备的实用工具集，核心是支持 JSONPath 查询的结构化数据查看器。所有计算都在浏览器本地完成，敏感数据不会离开你的机器。",
+          "bodyHtml": "<h2>在本地完成的开发工具</h2>\n<p>Dev Lab 关注日常开发中反复出现的数据处理：查看 JSON、用 JSONPath 查询结构，以及在不把数据发往任何地方的前提下检查取值。</p>\n<p>所有计算都在浏览器沙箱内完成，没有上传步骤，也没有服务端处理；配置文件、接口返回与凭据始终留在你自己的机器上。</p>\n<p>源码托管在 GitHub。新的工具会在确认真实有用后加入，并继续遵守本地优先的约束。</p>\n",
+          "highlights": [
+            {
+              "title": "本地优先",
+              "description": "无需上传，所有数据都在浏览器内处理。"
+            },
+            {
+              "title": "JSONPath 查询",
+              "description": "无需临时脚本即可查询结构化数据。"
+            },
+            {
+              "title": "开源",
+              "description": "代码公开在 GitHub 上。"
+            }
+          ],
+          "badge": null,
+          "seoTitle": "Dev Lab — 曜珀科技",
+          "seoDescription": "支持 JSONPath 查询的浏览器本地开发者工具箱，数据无需上传。"
+        }
+      }
+    },
+    {
+      "slug": "ahsarah-guide",
       "icon": "🧭",
       "url": null,
       "logoImage": null,
       "coverImage": null,
       "featured": true,
-      "order": 1,
+      "order": 2,
       "translations": {
         "en-gb": {
           "name": "Ahsarah Guide",
@@ -475,7 +532,7 @@
       "logoImage": null,
       "coverImage": null,
       "featured": true,
-      "order": 2,
+      "order": 3,
       "translations": {
         "en-gb": {
           "name": "Prototype Manager",
@@ -514,6 +571,63 @@
           "badge": null,
           "seoTitle": "Prototype Manager — 曜珀科技",
           "seoDescription": "零配置的局域网 HTML 原型与静态构建托管工具。"
+        }
+      }
+    },
+    {
+      "slug": "dnsmasq-admin",
+      "icon": "📡",
+      "url": "https://github.com/onixbyte-opensource/dnsmasq-admin",
+      "logoImage": null,
+      "coverImage": null,
+      "featured": true,
+      "order": 4,
+      "translations": {
+        "en-gb": {
+          "name": "DNSMasq Admin",
+          "tagline": "A web admin interface for dnsmasq.",
+          "summary": "A focused web interface for reviewing and updating dnsmasq DNS and DHCP settings, without hand-editing configuration files.",
+          "bodyHtml": "<h2>dnsmasq configuration without the config file</h2>\n<p>DNSMasq Admin wraps the DNS and DHCP settings teams touch most often in a small web interface. It is aimed at networks where dnsmasq is already the right tool, but hand-editing configuration files is still the default workflow.</p>\n<p>The project is open source and distributed through our GitHub organisation.</p>\n",
+          "highlights": [
+            {
+              "title": "One place for DNS and DHCP",
+              "description": "Review the settings that change most often."
+            },
+            {
+              "title": "Fewer manual edits",
+              "description": "Make routine changes through the UI instead of editing files."
+            },
+            {
+              "title": "Open source",
+              "description": "Source and releases live in the GitHub organisation."
+            }
+          ],
+          "badge": null,
+          "seoTitle": "dnsmasq-admin — OnixByte",
+          "seoDescription": "A web admin interface for reviewing and updating dnsmasq DNS and DHCP settings."
+        },
+        "zh-hans": {
+          "name": "DNSMasq Admin",
+          "tagline": "dnsmasq 的 Web 管理界面。",
+          "summary": "用于查看和调整 dnsmasq DNS 与 DHCP 配置的轻量 Web 界面，减少直接编辑配置文件的需要。",
+          "bodyHtml": "<h2>不必直接修改配置文件的 dnsmasq 管理</h2>\n<p>DNSMasq Admin 把日常最常调整的 DNS 与 DHCP 设置集中到一个轻量 Web 界面中，面向那些已经使用 dnsmasq、但仍在手工编辑配置文件的网络环境。</p>\n<p>项目已开源，源码与发布版本位于我们的 GitHub 组织。</p>\n",
+          "highlights": [
+            {
+              "title": "集中查看",
+              "description": "常用的 DNS 与 DHCP 设置在一处管理。"
+            },
+            {
+              "title": "减少手工编辑",
+              "description": "日常调整通过界面完成，而不是直接改文件。"
+            },
+            {
+              "title": "开源",
+              "description": "源码与版本发布在 GitHub 组织下。"
+            }
+          ],
+          "badge": null,
+          "seoTitle": "dnsmasq-admin — 曜珀科技",
+          "seoDescription": "用于查看和调整 dnsmasq DNS 与 DHCP 配置的轻量 Web 管理界面。"
         }
       }
     }
@@ -700,14 +814,14 @@
           "description": "Explore OnixByte's suite of proprietary products and SaaS platforms, delivering highly reliable digital services underpinned by solid engineering.",
           "bodyHtml": "<p>Alongside bespoke client engineering, we continuously incubate proprietary products. Each one starts from a genuine need and benefits from sustained technical stewardship.</p>\n",
           "seoTitle": "Products & Tools — OnixByte",
-          "seoDescription": "Ahsarah Guide and Prototype Manager — products built and maintained by OnixByte."
+          "seoDescription": "Dev Lab, dnsmasq-admin, Ahsarah Guide and Prototype Manager — products built and maintained by OnixByte."
         },
         "zh-hans": {
           "title": "产品矩阵",
           "description": "探索曜珀科技（OnixByte）的自研产品与 SaaS 服务矩阵，以扎实工程提供高可用数字化服务。",
           "bodyHtml": "<p>除了为客户提供定制研发，我们也持续孵化自研产品。每一款都始于真实刚需，并坚持长期的工程投入与精细打磨。</p>\n",
           "seoTitle": "自研产品与工具 — 曜珀科技",
-          "seoDescription": "阿萨拉向导与 Prototype Manager —— 曜珀科技自研并长期维护的产品。"
+          "seoDescription": "Dev Lab、dnsmasq-admin、阿萨拉向导与 Prototype Manager —— 曜珀科技自研并长期维护的产品。"
         }
       }
     },
@@ -755,14 +869,14 @@
         "en-gb": {
           "title": "About OnixByte",
           "description": "A compact engineering team building bespoke systems and incubating its own products.",
-          "bodyHtml": "<p>OnixByte is a compact engineering team building software we would want to use ourselves. We take on bespoke systems for clients and incubate our own products, with the same standard applied to both: it has to keep working after launch.</p>\n<h2>A small team, deliberately</h2>\n<p>We stay small on purpose. Every engagement is handled by the engineers who will actually build and maintain the system — no layers of account management, no hand-offs to a team you have never met. That is what makes end-to-end ownership possible.</p>\n<h2>Engineering culture</h2>\n<ul>\n<li><strong>Plain language over jargon.</strong> You should understand what we are building and why.</li>\n<li><strong>Boring where it matters.</strong> Proven databases, predictable deployment pipelines and explicit error handling beat cleverness nobody can maintain.</li>\n<li><strong>Ownership after launch.</strong> Monitoring, maintenance and iteration are part of the job, not an upsell.</li>\n<li><strong>Write it down.</strong> Decisions, runbooks and trade-offs live in the repository, not in someone&#39;s head.</li>\n</ul>\n<h2>Full-stack capability</h2>\n<ul>\n<li><strong>Front end</strong>: React, TypeScript, Vite, Tailwind CSS, React Router</li>\n<li><strong>Back end</strong>: Node.js, Java, Kotlin, REST and GraphQL APIs</li>\n<li><strong>Data</strong>: PostgreSQL, MySQL, Redis, Directus</li>\n<li><strong>Mobile &amp; WeChat</strong>: WeChat mini-programmes, Android and HarmonyOS</li>\n<li><strong>Infrastructure</strong>: Linux, Docker, Nginx, private and on-premise deployment, CI/CD</li>\n</ul>\n",
+          "bodyHtml": "<p>OnixByte is a compact engineering team building software we would want to use ourselves. We take on bespoke systems for clients and incubate our own products, with the same standard applied to both: it has to keep working after launch.</p>\n<h2>Engineering culture</h2>\n<ul>\n<li><strong>Plain language over jargon.</strong> You should understand what we are building and why.</li>\n<li><strong>Boring where it matters.</strong> Proven databases, predictable deployment pipelines and explicit error handling beat cleverness nobody can maintain.</li>\n<li><strong>Ownership after launch.</strong> Monitoring, maintenance and iteration are part of the job, not an upsell.</li>\n<li><strong>Write it down.</strong> Decisions, runbooks and trade-offs live in the repository, not in someone&#39;s head.</li>\n</ul>\n<h2>Full-stack capability</h2>\n<ul>\n<li><strong>Front end</strong>: React, TypeScript, Vite, Tailwind CSS, React Router</li>\n<li><strong>Back end</strong>: Node.js, Java, Kotlin, REST and GraphQL APIs</li>\n<li><strong>Data</strong>: PostgreSQL, MySQL, Redis, Directus</li>\n<li><strong>Mobile &amp; WeChat</strong>: WeChat mini-programmes, Android and HarmonyOS</li>\n<li><strong>Infrastructure</strong>: Linux, Docker, Nginx, private and on-premise deployment, CI/CD</li>\n</ul>\n",
           "seoTitle": "About OnixByte",
           "seoDescription": "OnixByte is a compact, full-stack engineering team building bespoke systems and its own products."
         },
         "zh-hans": {
           "title": "关于曜珀",
           "description": "一支精干的工程团队，为客户构建专属系统，也孵化自己的产品。",
-          "bodyHtml": "<p>曜珀科技是一支精干的工程团队，我们构建自己愿意使用的软件。无论是客户的专属系统，还是自研产品，标准都一样：上线之后必须持续稳定运行。</p>\n<h2>刻意保持小团队</h2>\n<p>我们刻意保持小规模。每个项目都由真正负责构建与维护系统的工程师直接完成 —— 没有层层客户管理，也不会交接给一支你从未见过的团队。这是端到端负责能够成立的前提。</p>\n<h2>工程文化</h2>\n<ul>\n<li><strong>说人话，不堆术语。</strong> 您应该清楚我们在构建什么，以及为什么这样做。</li>\n<li><strong>关键处选择&quot;无聊&quot;的技术。</strong> 成熟的数据库、可预测的发布流程与明确的错误处理，胜过没人能维护的聪明设计。</li>\n<li><strong>上线后仍然负责。</strong> 监控、维护与迭代是工作的一部分，而不是额外收费项。</li>\n<li><strong>把事写下来。</strong> 决策、运维手册与取舍记录留在仓库里，而不是某个人的脑中。</li>\n</ul>\n<h2>全栈能力</h2>\n<ul>\n<li><strong>前端</strong>：React、TypeScript、Vite、Tailwind CSS、React Router</li>\n<li><strong>后端</strong>：Node.js、Java、Kotlin、REST 与 GraphQL API</li>\n<li><strong>数据</strong>：PostgreSQL、MySQL、Redis、Directus</li>\n<li><strong>移动端与微信</strong>：微信小程序、Android 与 HarmonyOS</li>\n<li><strong>基础设施</strong>：Linux、Docker、Nginx、私有化 / 本地化部署、CI/CD</li>\n</ul>\n",
+          "bodyHtml": "<p>曜珀科技是一支精干的工程团队，我们构建自己愿意使用的软件。无论是客户的专属系统，还是自研产品，标准都一样：上线之后必须持续稳定运行。</p>\n<h2>工程文化</h2>\n<ul>\n<li><strong>说人话，不堆术语。</strong> 您应该清楚我们在构建什么，以及为什么这样做。</li>\n<li><strong>关键处选择&quot;无聊&quot;的技术。</strong> 成熟的数据库、可预测的发布流程与明确的错误处理，胜过没人能维护的聪明设计。</li>\n<li><strong>上线后仍然负责。</strong> 监控、维护与迭代是工作的一部分，而不是额外收费项。</li>\n<li><strong>把事写下来。</strong> 决策、运维手册与取舍记录留在仓库里，而不是某个人的脑中。</li>\n</ul>\n<h2>全栈能力</h2>\n<ul>\n<li><strong>前端</strong>：React、TypeScript、Vite、Tailwind CSS、React Router</li>\n<li><strong>后端</strong>：Node.js、Java、Kotlin、REST 与 GraphQL API</li>\n<li><strong>数据</strong>：PostgreSQL、MySQL、Redis、Directus</li>\n<li><strong>移动端与微信</strong>：微信小程序、Android 与 HarmonyOS</li>\n<li><strong>基础设施</strong>：Linux、Docker、Nginx、私有化 / 本地化部署、CI/CD</li>\n</ul>\n",
           "seoTitle": "关于曜珀科技",
           "seoDescription": "曜珀科技是一支精干的全栈工程团队，构建专属系统与自研产品。"
         }

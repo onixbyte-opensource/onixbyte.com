@@ -12,6 +12,7 @@ pnpm build:cn         # .cn build (Chinese unprefixed, ICP/MPS filings)
 pnpm preview          # serve dist/
 pnpm theme:build      # rebuild src/themes/generated from src/themes/onixbyte.ts
 pnpm content:pull     # refresh src/content/snapshot.json from Directus
+pnpm deploy:cn        # pull, build .cn and atomically publish to onixbyte.cn
 pnpm directus:setup   # idempotent Directus schema + seed (needs admin credentials)
 pnpm lint             # ESLint (flat config)
 pnpm typecheck        # tsc -b
@@ -100,6 +101,10 @@ astryx-theme, components, utilities;`.** The layer statement must stay above
   time.
 - **Content changes need a rebuild.** If the CMS moves, update `DIRECTUS_URL`;
   the URL is only used at build time.
+- **Publishing the cn site** is `pnpm deploy:cn`. It forces a live pull, builds
+  with `VITE_CONTACT_ENDPOINT`, uploads to `root@onixbyte.cn` and atomically
+  swaps `/var/httpd/onixbyte`, keeping a timestamped backup. Required SSH key:
+  `~/.ssh/id_ed25519`. There is no automatic Directus-to-deploy trigger yet.
 - **Translation fallback is centralised** in `scripts/lib/content-model.mjs`
   (`completeTranslations`). Do not scatter fallbacks across pages.
 - **Adding a collection field** touches four places: `scripts/lib/schema.mjs`,
